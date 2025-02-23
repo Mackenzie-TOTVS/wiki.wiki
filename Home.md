@@ -14,16 +14,21 @@ A plataforma possibilita que **médicos e recepcionistas organizem a agenda** de
 
 ---
 
-## 📖 Sobre o Projeto
+## 📖 Sumario 
+- [1️⃣ Introdução](#1️⃣-introdução)  
+- [2️⃣ Cenário de Negócio](#2️⃣-cenário-de-negócio)  
+  - [2.1 Problema ou Oportunidade Percebida](#21-problema-ou-oportunidade-percebida)  
+  - [2.2 Justificativa para a Demanda](#22-justificativa-para-a-demanda)  
+  - [2.3 Descrição do Produto](#23-descrição-do-produto)  
+  - [2.4 Clientes, Usuários e Envolvidos](#24-clientes-usuários-e-envolvidos)  
+  - [2.5 Critérios de Qualidade](#25-critérios-de-qualidade)  
+- [3️⃣ Modelo de Casos de Uso](#3️⃣-modelo-de-casos-de-uso)  
+  - [3.1 Identificação dos Casos de Uso](#31-identificação-dos-casos-de-uso)  
+  - [3.2 Descrição Resumida dos Casos de Uso](#32-descrição-resumida-dos-casos-de-uso)  
+  - [3.3 Caso de Uso Crítico - Descrição Detalhada](#33-caso-de-uso-crítico---descrição-detalhada)  
+- [4️⃣ Diagrama UML do Caso de Uso](#4️⃣-diagrama-uml-do-caso-de-uso)  
+- [5️⃣ Conclusão](#5️⃣-conclusão)
 
-📝 Este projeto tem como objetivo ...
-
-💡 Principais funcionalidades:
-- ✅ Funcionalidade 1
-- ✅ Funcionalidade 2
-- ✅ Funcionalidade 3
-
----
 
 ## 🚀 Como Rodar o Projeto
 
