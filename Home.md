@@ -2,7 +2,7 @@
 
 > 🌟 Um pequeno resumo sobre o projeto.
 
-O **MediAgenda** é um sistema de agendamento de consultas médicas que permite que **pacientes marquem e gerenciem seus atendimentos** de forma rápida e eficiente, sem precisar ligar para a clínica.  
+O **agendeJá** é um sistema de agendamento de consultas médicas que permite que **pacientes marquem e gerenciem seus atendimentos** de forma rápida e eficiente, sem precisar ligar para a clínica.  
 
 A plataforma possibilita que **médicos e recepcionistas organizem a agenda** de maneira digital, reduzindo erros e otimizando o atendimento.  
 
@@ -41,7 +41,7 @@ O atual processo de marcação de consultas médicas apresenta desafios, tais co
 - Falta de lembretes para pacientes, resultando em ausências.  
 - Dificuldade para médicos organizarem suas agendas.  
 
-O **MediAgenda** propõe uma solução digital para eliminar esses problemas e tornar o processo mais eficiente.  
+O **AgendeJá** propõe uma solução digital para eliminar esses problemas e tornar o processo mais eficiente.  
 
 ---
 
@@ -55,7 +55,7 @@ O **MediAgenda** propõe uma solução digital para eliminar esses problemas e t
 ---
 
 ## 🔹 2.3 Descrição do Produto  
-O **MediAgenda** é uma **plataforma digital** que permite que pacientes, médicos e clínicas organizem os atendimentos de forma eficiente.  
+O **AgendeJá** é uma **plataforma digital** que permite que pacientes, médicos e clínicas organizem os atendimentos de forma eficiente.  
 
 🔹 **Principais funcionalidades:**  
  **Marcação de consultas online** – Pacientes escolhem especialidade, data e horário disponíveis.  
