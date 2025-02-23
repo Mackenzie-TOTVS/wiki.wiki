@@ -88,11 +88,44 @@ O **AgendeJá** é uma **plataforma digital** que permite que pacientes, médico
 
 ---
 
-### **📌 Como esse Markdown será exibido na Wiki do GitHub?**  
-✔ O **título principal (#)** destaca "Cenário de Negócio".  
-✔ Os **subtítulos menores (## 🔹)** organizam os tópicos de forma clara.  
-✔ **Ícones** tornam o conteúdo mais visual e intuitivo.  
-✔ **Listas e marcações (✅, 👤, 👥)** ajudam na leitura
+
+# 📌 Especificação de Caso de Uso - MediAgenda  
+
+## 📊 1. Identificação dos Casos de Uso  
+
+A tabela abaixo apresenta os principais casos de uso do **MediAgenda**.
+
+| **Código** | **Nome do Caso de Uso** | **Descrição** |
+|------------|------------------------|--------------|
+| CU01 | Paciente marca consulta | O paciente acessa o sistema e agenda uma consulta com um médico. |
+| CU02 | Médico visualiza agenda | O médico pode ver e gerenciar seus horários disponíveis. |
+| CU03 | Recepcionista gerencia consultas | A recepcionista pode alterar, cancelar e confirmar consultas. |
+| CU04 | Sistema envia lembretes | O sistema envia notificações para lembrar os pacientes sobre consultas. |
+
+---
+
+## 🎯 2. Caso de Uso Crítico - Descrição Detalhada  
+
+Aqui está a descrição detalhada do caso de uso **"Paciente marca consulta"**, um dos processos mais importantes do **MediAgenda**.
+
+| **Campo** | **Descrição** |
+|------------|--------------|
+| **Código** | CU01 |
+| **Nome** | Paciente marca consulta |
+| **Ator Principal** | Paciente |
+| **Descrição** | O paciente acessa o sistema, escolhe a especialidade, seleciona um médico e agenda a consulta. |
+| **Pré-condições** | O paciente precisa estar cadastrado e logado no sistema. |
+| **Fluxo Principal** | 1. O paciente faz login. <br> 2. Escolhe a especialidade médica. <br> 3. Seleciona um médico e visualiza os horários disponíveis. <br> 4. Confirma a consulta. <br> 5. O sistema envia um e-mail/SMS confirmando a marcação. |
+| **Exceções** | 1. O paciente não está logado → O sistema pede para ele fazer login. <br> 2. Não há horários disponíveis → O sistema informa que não há horários livres e sugere outras datas. |
+
+---
+
+
+
+
+
+
+
 ## 🚀 Como Rodar o Projeto
 
 1. **Clone o repositório**:
