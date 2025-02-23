@@ -104,6 +104,20 @@ A tabela abaixo apresenta os principais casos de uso do **AgendeJá**.
 
 ---
 
+## 📌 1.1 Descrição Resumida dos Casos de Uso  
+
+A tabela abaixo apresenta um resumo dos principais casos de uso do **MediAgenda**.
+
+| **Código** | **Nome do Caso de Uso** | **Descrição Resumida** |
+|------------|------------------------|-------------------------|
+| CU01 | Paciente marca consulta | O paciente acessa o sistema, escolhe a especialidade e agenda uma consulta com um médico. |
+| CU02 | Médico visualiza agenda | O médico pode acessar o sistema para visualizar e gerenciar seus horários de atendimento. |
+| CU03 | Recepcionista gerencia consultas | A recepcionista pode alterar, cancelar e confirmar consultas agendadas pelos pacientes. |
+| CU04 | Sistema envia lembretes | O sistema automaticamente envia notificações para lembrar os pacientes sobre consultas agendadas. |
+
+
+---
+
 ## 🎯 2. Caso de Uso Crítico - Descrição Detalhada  
 
 Aqui está a descrição detalhada do caso de uso **"Paciente marca consulta"**, um dos processos mais importantes do **MediAgenda**.
