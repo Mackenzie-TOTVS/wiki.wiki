@@ -95,12 +95,12 @@ O **AgendeJá** é uma **plataforma digital** que permite que pacientes, médico
 
 A tabela abaixo apresenta os principais casos de uso do **AgendeJá**.
 
-| **Código** | **Nome do Caso de Uso** | **Descrição** |
-|------------|------------------------|--------------|
-| CU01 | Paciente marca consulta | O paciente acessa o sistema e agenda uma consulta com um médico. |
-| CU02 | Médico visualiza agenda | O médico pode ver e gerenciar seus horários disponíveis. |
-| CU03 | Recepcionista gerencia consultas | A recepcionista pode alterar, cancelar e confirmar consultas. |
-| CU04 | Sistema envia lembretes | O sistema envia notificações para lembrar os pacientes sobre consultas. |
+| **Código** | **Nome do Caso de Uso** |
+|------------|------------------------|
+| CU01 | Paciente marca consulta 
+| CU02 | Médico visualiza agenda 
+| CU03 | Recepcionista gerencia consultas 
+| CU04 | Sistema envia lembretes 
 
 ---
 
