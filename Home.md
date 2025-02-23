@@ -140,8 +140,8 @@ Aqui está a descrição detalhada do caso de uso **"Paciente marca consulta"**,
 
 
 
-## 🚀 Como Rodar o Projeto
+## 🚀 Diagrama UML 
 
-1. **Clone o repositório**:
-   ```bash
-   git clone https://github.com/usuario/repo.git
+
+<img width="599" alt="Captura de Tela 2025-02-23 às 12 49 44" src="https://github.com/user-attachments/assets/87a98331-f561-4531-ac77-4236c1d95cc3" />
+
