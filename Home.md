@@ -89,11 +89,11 @@ O **AgendeJá** é uma **plataforma digital** que permite que pacientes, médico
 ---
 
 
-# 📌 Especificação de Caso de Uso - MediAgenda  
+# 📌 Especificação de Caso de Uso - AgendeJá 
 
 ## 📊 1. Identificação dos Casos de Uso  
 
-A tabela abaixo apresenta os principais casos de uso do **MediAgenda**.
+A tabela abaixo apresenta os principais casos de uso do **AgendeJá**.
 
 | **Código** | **Nome do Caso de Uso** | **Descrição** |
 |------------|------------------------|--------------|
