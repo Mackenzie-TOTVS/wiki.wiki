@@ -1,6 +1,11 @@
-# 📌 Nome do Projeto
+# 📌AgendeJá - - Sistema de Agendamento de Consultas Médicas
 
 > 🌟 Um pequeno resumo sobre o projeto.
+
+O **MediAgenda** é um sistema de agendamento de consultas médicas que permite que **pacientes marquem e gerenciem seus atendimentos** de forma rápida e eficiente, sem precisar ligar para a clínica.  
+
+A plataforma possibilita que **médicos e recepcionistas organizem a agenda** de maneira digital, reduzindo erros e otimizando o atendimento.  
+
 
 ---
 
