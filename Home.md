@@ -58,11 +58,11 @@ O **MediAgenda** propõe uma solução digital para eliminar esses problemas e t
 O **MediAgenda** é uma **plataforma digital** que permite que pacientes, médicos e clínicas organizem os atendimentos de forma eficiente.  
 
 🔹 **Principais funcionalidades:**  
-✅ **Marcação de consultas online** – Pacientes escolhem especialidade, data e horário disponíveis.  
-✅ **Gestão de agenda para médicos** – Médicos visualizam e administram seus horários.  
-✅ **Notificações automáticas** – Lembretes por e-mail ou SMS para evitar faltas.  
-✅ **Interface intuitiva** – Fácil de usar para todos os usuários.  
-✅ **Segurança de dados** – Proteção das informações dos pacientes conforme a LGPD.  
+ **Marcação de consultas online** – Pacientes escolhem especialidade, data e horário disponíveis.  
+ **Gestão de agenda para médicos** – Médicos visualizam e administram seus horários.  
+ **Notificações automáticas** – Lembretes por e-mail ou SMS para evitar faltas.  
+ **Interface intuitiva** – Fácil de usar para todos os usuários.  
+ **Segurança de dados** – Proteção das informações dos pacientes conforme a LGPD.  
 
 ---
 
@@ -80,11 +80,11 @@ O **MediAgenda** é uma **plataforma digital** que permite que pacientes, médic
 
 ## 🔹 2.5 Critérios de Qualidade  
 🔹 **Requisitos essenciais do sistema:**  
-✅ **Interface intuitiva:** Deve ser fácil de usar para pacientes e médicos.  
-✅ **Segurança e conformidade com a LGPD:** Proteção dos dados dos usuários.  
-✅ **Disponibilidade:** O sistema deve estar acessível 24/7.  
-✅ **Lembretes automáticos:** Notificações para reduzir ausências.  
-✅ **Escalabilidade:** Capacidade de crescer conforme a demanda da clínica.  
+ **Interface intuitiva:** Deve ser fácil de usar para pacientes e médicos.  
+ **Segurança e conformidade com a LGPD:** Proteção dos dados dos usuários.  
+ **Disponibilidade:** O sistema deve estar acessível 24/7.  
+ **Lembretes automáticos:** Notificações para reduzir ausências.  
+ **Escalabilidade:** Capacidade de crescer conforme a demanda da clínica.  
 
 ---
 
