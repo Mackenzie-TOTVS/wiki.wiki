@@ -29,6 +29,7 @@ A plataforma possibilita que **médicos e recepcionistas organizem a agenda** de
 - [4️⃣ Diagrama UML do Caso de Uso](#4️⃣-diagrama-uml-do-caso-de-uso)  
 - [5️⃣ Conclusão](#5️⃣-conclusão)
 
+-- 
 
 ## 🚀 Como Rodar o Projeto
 
