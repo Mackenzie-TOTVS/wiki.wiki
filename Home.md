@@ -6,11 +6,11 @@ O **MediAgenda** é um sistema de agendamento de consultas médicas que permite 
 
 A plataforma possibilita que **médicos e recepcionistas organizem a agenda** de maneira digital, reduzindo erros e otimizando o atendimento.  
 
-✅ **Marcação de consultas online** – Pacientes escolhem especialidade, data e horário disponíveis.  
-✅ **Gestão de agenda para médicos** – Médicos visualizam e administram seus horários.  
-✅ **Notificações automáticas** – Lembretes por e-mail ou SMS para evitar faltas.  
-✅ **Interface intuitiva** – Fácil de usar para todos os usuários.  
-✅ **Segurança de dados** – Proteção das informações dos pacientes conforme a LGPD. 
+ **Marcação de consultas online** – Pacientes escolhem especialidade, data e horário disponíveis.  
+ **Gestão de agenda para médicos** – Médicos visualizam e administram seus horários.  
+ **Notificações automáticas** – Lembretes por e-mail ou SMS para evitar faltas.  
+ **Interface intuitiva** – Fácil de usar para todos os usuários.  
+ **Segurança de dados** – Proteção das informações dos pacientes conforme a LGPD. 
 
 ---
 
@@ -30,6 +30,72 @@ A plataforma possibilita que **médicos e recepcionistas organizem a agenda** de
 - [5️⃣ Conclusão](#5️⃣-conclusão)
 
 -- 
+
+
+## 📌 1. Problema ou Oportunidade Percebida  
+
+📌 O atual processo de marcação de consultas médicas apresenta desafios, tais como:  
+- Longas esperas em chamadas telefônicas.  
+- Possibilidade de erros no agendamento manual.  
+- Falta de lembretes para pacientes, resultando em ausências.  
+- Dificuldade para médicos organizarem suas agendas.  
+
+🔹 **Solução:** O **MediAgenda** oferece uma plataforma online para facilitar o agendamento, evitando problemas comuns dos métodos tradicionais.  
+
+---
+
+## 📌 2. Justificativa para a Demanda  
+
+🔹 **Por que esse sistema é necessário?**  
+- Pacientes querem marcar consultas de forma simples e rápida.  
+- Clínicas precisam de organização na gestão da agenda.  
+- Médicos necessitam de uma plataforma confiável para administrar atendimentos.  
+- A tecnologia pode reduzir falhas, otimizando a experiência para todos os envolvidos.  
+
+---
+
+## 📌 3. Descrição do Produto  
+
+🖥️ O **MediAgenda** é uma **plataforma digital** que permite que pacientes, médicos e clínicas organizem os atendimentos de forma eficiente.  
+
+🔹 **Principais funcionalidades:**  
+ **Marcação de consultas online** – Pacientes escolhem especialidade, data e horário disponíveis.  
+ **Gestão de agenda para médicos** – Médicos visualizam e administram seus horários.  
+ **Notificações automáticas** – Lembretes por e-mail ou SMS para evitar faltas.  
+ **Interface intuitiva** – Fácil de usar para todos os usuários.  
+ **Segurança de dados** – Proteção das informações dos pacientes conforme a LGPD.  
+
+---
+
+## 📌 4. Clientes, Usuários e Envolvidos  
+
+ **Usuários principais:**  
+- **Pacientes:** Marcam e acompanham consultas.  
+- **Médicos:** Organizam e confirmam atendimentos.  
+- **Recepcionistas:** Administram os agendamentos.  
+
+👤 **Outros envolvidos:**  
+- **Clínicas/Hospitais** – Administradores do sistema.  
+- **Desenvolvedores** – Responsáveis pela manutenção do software.  
+
+---
+
+## 📌 5. Critérios de Qualidade  
+
+🔹 **Requisitos essenciais do sistema:**  
+ **Interface intuitiva:** Deve ser fácil de usar para pacientes e médicos.  
+ **Segurança e conformidade com a LGPD:** Proteção dos dados dos usuários.  
+ **Disponibilidade:** O sistema deve estar acessível 24/7.  
+ **Lembretes automáticos:** Notificações para reduzir ausências.  
+ **Escalabilidade:** Capacidade de crescer conforme a demanda da clínica.  
+
+---
+
+## 🎯 Conclusão  
+
+O **MediAgenda** é um sistema inovador que visa **melhorar a experiência dos pacientes e otimizar o fluxo de trabalho das clínicas**, reduzindo atrasos e falhas no agendamento.  
+
+🔹 *Projeto em desenvolvimento para tornar a marcação de consultas mais simples e acessível para todos!* 🚀  
 
 ## 🚀 Como Rodar o Projeto
 
