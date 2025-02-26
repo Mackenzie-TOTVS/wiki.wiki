@@ -95,9 +95,9 @@ O **AgendeJá** é uma **plataforma digital** que permite que pacientes, médico
 
 ## 📊 1. Identificação dos Casos de Uso  
 
-A tabela abaixo apresenta os principais casos de uso do **AgendeJá**.
+A tabela abaixo apresenta os principais atores do **AgendeJá**.
 
-| **Código** | **Nome do Caso de Uso** |
+| **Código** | **Nome dos Atores** |
 |------------|------------------------|
 | CU01 | Paciente
 | CU02 | Médico 
