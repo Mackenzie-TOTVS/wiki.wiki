@@ -184,5 +184,6 @@ Aqui está a especificação detalhada do caso de uso **"Paciente marca consulta
 ## 🚀 Diagrama UML 
 
 
-<img width="599" alt="Captura de Tela 2025-02-23 às 12 49 44" src="https://github.com/user-attachments/assets/87a98331-f561-4531-ac77-4236c1d95cc3" />
+![Captura de Tela 2025-02-26 às 13 39 59](https://github.com/user-attachments/assets/e4cbf501-aeb4-4093-916e-8b1d99ec70cd)
+
 
