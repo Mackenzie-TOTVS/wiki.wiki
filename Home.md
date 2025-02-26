@@ -121,7 +121,7 @@ A tabela abaixo apresenta um resumo dos principais casos de uso do **MediAgenda*
 
 ## 🎯 2. Caso de Uso Crítico - Descrição Detalhada  
 
-Aqui está a especificação detalhada do caso de uso **"Paciente marca consulta"**, um dos processos mais importantes do **MediAgenda**.
+Aqui está a especificação detalhada do caso de uso **"Paciente marca consulta"**, um dos processos mais importantes do **AgendeJá**.
 
 ---
 
