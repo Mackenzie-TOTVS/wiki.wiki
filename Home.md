@@ -121,17 +121,57 @@ A tabela abaixo apresenta um resumo dos principais casos de uso do **MediAgenda*
 
 ## 🎯 2. Caso de Uso Crítico - Descrição Detalhada  
 
-Aqui está a descrição detalhada do caso de uso **"Paciente marca consulta"**, um dos processos mais importantes do **MediAgenda**.
+Aqui está a especificação detalhada do caso de uso **"Paciente marca consulta"**, um dos processos mais importantes do **MediAgenda**.
+
+---
+
+### 📌 Especificação de Caso de Uso  
 
 | **Campo** | **Descrição** |
 |------------|--------------|
-| **Código** | CU01 |
+| **Identificador** | CU01 |
 | **Nome** | Paciente marca consulta |
-| **Ator Principal** | Paciente |
-| **Descrição** | O paciente acessa o sistema, escolhe a especialidade, seleciona um médico e agenda a consulta. |
-| **Pré-condições** | O paciente precisa estar cadastrado e logado no sistema. |
-| **Fluxo Principal** | 1. O paciente faz login. <br> 2. Escolhe a especialidade médica. <br> 3. Seleciona um médico e visualiza os horários disponíveis. <br> 4. Confirma a consulta. <br> 5. O sistema envia um e-mail/SMS confirmando a marcação. |
-| **Exceções** | 1. O paciente não está logado → O sistema pede para ele fazer login. <br> 2. Não há horários disponíveis → O sistema informa que não há horários livres e sugere outras datas. |
+| **Atores** | Paciente, Sistema |
+| **Sumário** | O paciente acessa o sistema, escolhe a especialidade, seleciona um médico e agenda uma consulta. O sistema confirma o agendamento e envia uma notificação ao paciente. |
+| **Pré-condição** | O paciente deve estar cadastrado e logado no sistema. |
+| **Pós-condição** | A consulta é registrada, e o paciente recebe uma notificação por e-mail ou SMS com a confirmação da consulta. |
+
+---
+
+### 📌 Fluxo Principal  
+
+| **Ações do Ator** | **Ações do Sistema** |
+|-------------------|----------------------|
+| 1. O paciente acessa o sistema e faz login. | 2. Valida as credenciais e exibe o painel principal. |
+| 3. O paciente seleciona a opção "Marcar Consulta". | 4. Exibe a lista de especialidades disponíveis. |
+| 5. O paciente escolhe a especialidade desejada. | 6. Exibe os médicos disponíveis para a especialidade escolhida. |
+| 7. O paciente seleciona um médico. | 8. Exibe os horários disponíveis do médico. |
+| 9. O paciente escolhe um horário. | 10. Registra o agendamento e gera uma confirmação. |
+| 11. O paciente confirma a consulta. | 12. Envia uma notificação de confirmação ao paciente. |
+
+---
+
+### 📌 Fluxos Alternativos  
+
+#### **5a. Paciente deseja visualizar detalhes do médico antes de escolher**
+| **Ações do Ator** | **Ações do Sistema** |
+|-------------------|----------------------|
+| 1. O paciente seleciona "Ver Perfil do Médico". | 2. Exibe informações detalhadas sobre o médico (experiência, avaliações, etc.). |
+| 3. O paciente decide prosseguir com o agendamento. | 4. Retorna à tela de seleção de horários. |
+
+---
+
+### 📌 Fluxos de Exceção  
+
+#### **4a. Paciente não está logado no sistema**
+| **Ações do Ator** | **Ações do Sistema** |
+|-------------------|----------------------|
+| 1. O paciente tenta acessar a opção "Marcar Consulta". | 2. O sistema redireciona para a tela de login. |
+
+#### **10a. Médico não tem horários disponíveis**
+| **Ações do Ator** | **Ações do Sistema** |
+|-------------------|----------------------|
+| 1. O paciente seleciona um médico sem horários disponíveis. | 2. O sistema informa que não há horários e sugere outros médicos. |
 
 ---
 
