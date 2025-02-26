@@ -99,10 +99,10 @@ A tabela abaixo apresenta os principais casos de uso do **AgendeJá**.
 
 | **Código** | **Nome do Caso de Uso** |
 |------------|------------------------|
-| CU01 | Paciente marca consulta 
-| CU02 | Médico visualiza agenda 
-| CU03 | Recepcionista gerencia consultas 
-| CU04 | Sistema envia lembretes 
+| CU01 | Paciente
+| CU02 | Médico 
+| CU03 | Recepcionista
+| CU04 | Sistema  
 
 ---
 
