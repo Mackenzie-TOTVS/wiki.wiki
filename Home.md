@@ -110,15 +110,14 @@ A tabela abaixo apresenta os principais atores do **AgendeJá**.
 
 A tabela abaixo apresenta um resumo dos principais casos de uso do **MediAgenda**.
 
-| **Código** | **Nome do Caso de Uso** | **Descrição Resumida** |
-|------------|------------------------|-------------------------|
-| CU01 | Paciente marca consulta | O paciente acessa o sistema, escolhe a especialidade e agenda uma consulta com um médico. |
-| CU02 | Médico visualiza agenda | O médico pode acessar o sistema para visualizar e gerenciar seus horários de atendimento. |
-| CU03 | Recepcionista gerencia consultas | A recepcionista pode alterar, cancelar e confirmar consultas agendadas pelos pacientes. |
-| CU04 | Sistema envia lembretes | O sistema automaticamente envia notificações para lembrar os pacientes sobre consultas agendadas. |
+| **Código** | **Nome do Caso de Uso** | **Atores** | **Descrição Resumida** |
+|------------|------------------------|------------|-------------------------|
+| CU01 | Paciente marca consulta | Paciente, Sistema | O paciente acessa o sistema, escolhe a especialidade, seleciona um médico e agenda a consulta. O sistema confirma o agendamento e envia uma notificação. |
+| CU02 | Médico visualiza agenda | Médico, Sistema | O médico acessa o sistema para visualizar e gerenciar sua agenda de atendimentos, podendo confirmar, reagendar ou cancelar consultas. |
+| CU03 | Recepcionista gerencia consultas | Recepcionista, Paciente, Sistema | A recepcionista acessa o sistema para alterar, cancelar ou confirmar consultas, garantindo que os horários fiquem organizados. O paciente recebe notificações sobre as mudanças. |
+| CU04 | Sistema envia lembretes | Sistema, Paciente | O sistema automaticamente envia notificações por e-mail ou SMS para lembrar os pacientes sobre consultas agendadas e evitar faltas. |
 
 
----
 
 ## 🎯 2. Caso de Uso Crítico - Descrição Detalhada  
 
